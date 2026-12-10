@@ -1,0 +1,5 @@
+.env
+.venv/
+venv/
+banco_chroma/
+__pycache__/
